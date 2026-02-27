@@ -1,0 +1,180 @@
+*
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Fredoka One', cursive;
+}
+
+body
+{
+    background-color: black;
+}
+
+nav
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #16181c;
+    gap: 10px;
+    padding: 15px;
+}
+
+.navTitle
+{
+  font-size: 20px;
+  font-weight: 700;
+  color: #1da1f2;
+}
+
+main
+{
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+.card
+{
+    background: #16181c;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 675px;
+    padding: 15px;
+}
+
+hr
+{
+    border: none;
+    border-top: 2px solid white;
+    margin: 10px 0;
+}
+
+.avatar
+{
+    width: 50px;
+    height: 50px;
+    background: rgb(189, 185, 185);
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.txtBox 
+{
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+.txtBoxRight
+{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.txtBoxFooter 
+{
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  min-height: 60px;
+  background: transparent;
+  color: white;
+  resize: none;
+}
+
+textarea::placeholder {
+  color: #ffffff;
+}
+
+#charCounter {
+  font-size: 15px;
+  color: #ffffff;
+}
+
+#charCounter.warning { color: orange; }
+#charCounter.danger  { color: red; font-weight: bold; }
+
+button#tweetButton
+{
+  background: #1da1f2;
+  color: white;
+  border: none;
+  border-radius: 950px;
+  padding: 8px 18px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button#tweetButton:hover:not(:disabled) {
+  background: #1a91da;
+}
+
+button#tweetButton:disabled {
+  background: #9dd0f7;
+  cursor: not-allowed;
+}
+
+.tweet {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  padding: 12px 0;
+}
+
+.userName
+{
+    font-weight: 500;
+    font-size: 16px;
+    color: white;
+}
+
+.userInfo
+{
+    font-size: 14px;
+    color: white;
+}
+
+.tweetBody
+{
+  font-size: 14px;
+  color: #ffffff;
+  margin-top: 2px;
+  line-height: 2;
+}
+
+.tweetActions
+{
+  display: flex;
+  gap: 131px;
+  margin-top: 8px;
+}
+
+.tweetActions button {
+  background: #1da1f2;
+  width: 55px;
+  border: none;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 999px;
+}
+
+.tweetActions button:hover 
+{
+  color: #1da1f2;
+  background: #7cb1d6;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tweeter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+    <nav>
+        <span class="navTitle">Tweeter</span>
+    </nav>
+
+    <main>
+        <div class="card">
+            <div class="txtBox">
+                <div class="avatar"></div>
+                <div class="txtBoxRight">
+                    <textarea id="tweetInput" placeholder="What's Happening?" maxlength="160" oninput="validateTweet()"></textarea>
+                    <div class="txtBoxFooter">
+                        <span id="charCounter">160 char remaining</span>
+                        <button id="tweetButton" onclick="postTweet()">Tweet</button>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="tweet">
+                <div class="profile"></div>
+                <div class="tweetRight">
+                    <div class="tweetHead">
+                        <span class="userName">Ryan Birge</span>
+                        <span class="userInfo">@ryan.birge67 · 2hr</span>
+                    </div>
+                    <div class="tweetBody">Just completed today's wordle! Got it in 3 tries! :D </div>
+                    <div class="tweetActions">
+                    <button>&#128172; 1</button>
+                    <button>&#8645;</button>
+                    <button>&#9825; 8</button>
+                    <button>&#8679;</button>
+                    </div>
+                </div>
+            </div>
+            <div id="tweetFeed"></div>
+        </div>
+    </main>
+    <script src="./JS/inputHandler.js"></script>
+</body>
